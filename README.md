@@ -6,6 +6,7 @@ The project is initially being developed as a **C++ console-based application** 
 
 ---
 
+
 ## 📌 Project Overview
 
 The Hospital Management System aims to provide a structured digital solution for managing the daily operations of a hospital.
