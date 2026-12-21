@@ -10,7 +10,7 @@
 | Programming Language | C++ |
 | Application Type | Menu-Driven Console Application |
 | Team Size | 4 Members |
-| Supervisor | Humnasri Ma'am |
+| Supervisor | Ammara  Naz |
 
 ## 2. Project Purpose
 
